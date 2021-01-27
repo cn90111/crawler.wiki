@@ -108,6 +108,6 @@ image_name 可決定圖片的名字，若不取名將會取 url 的最後一段�
 取得 element 的所有特徵  
 
 ## get_element_feature(self, element)
-取得元素的特徵，建議與 find_element_list 搭配使用
-為了避免取得重複的 element，因此僅以 id 與 xpath 去尋找特徵
-避免特徵過少取到複數的 element，xpath 將一路追朔至 div 為止，但依舊有可能會找到相同的 element
+取得元素的特徵，建議與 find_element_list 搭配使用  
+為了避免取得重複的 element，因此僅以 id 與 xpath 去尋找特徵   
+避免特徵過少取到複數的 element，xpath 將一路追朔至 div 為止，但依舊有可能會找到相同的 element  
